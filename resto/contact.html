@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hubungi Kami | Savoria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                500: "#f97316", // Warna Orange khas resto
+                600: "#ea580c",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50 font-sans text-gray-800">
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20">
+          <div class="flex items-center">
+            <span class="text-2xl font-bold text-brand-500">Savoria.</span>
+          </div>
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >About</a
+            >
+            <a
+              href="menu.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Menu</a
+            >
+            <a
+              href="gallery.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Gallery</a
+            >
+            <a href="contact.html" class="text-brand-500 font-semibold"
+              >Contact</a
+            >
+          </div>
+          <div class="hidden md:flex items-center space-x-4">
+            <div class="relative group">
+              <button
+                class="text-gray-600 hover:text-brand-500 font-medium flex items-center space-x-1 transition"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+                <span>Akun</span>
+              </button>
+              <div
+                class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
+              >
+                <a
+                  href="login.html"
+                  class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-t-lg"
+                  >🔐 Masuk</a
+                >
+                <a
+                  href="signup.html"
+                  class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-b-lg border-t border-gray-100"
+                  >✍️ Daftar Akun Baru</a
+                >
+              </div>
+            </div>
+            <a
+              href="book.html"
+              class="bg-brand-500 hover:bg-brand-600 text-white px-5 py-2 rounded-full font-medium transition shadow-lg shadow-orange-500/30"
+              >Reservasi Meja</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HEADER SECTION -->
+    <section
+      class="pt-28 pb-16 bg-gradient-to-br from-brand-500/5 to-brand-500/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-4">
+          Hubungi <span class="text-brand-500">Kami</span>
+        </h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Punya pertanyaan? Kami siap membantu Anda. Hubungi kami melalui form
+          di bawah atau langsung ke kontak kami.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT INFO & FORM SECTION -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+          <!-- Alamat -->
+          <div
+            class="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition duration-300"
+          >
+            <div
+              class="inline-flex items-center justify-center w-14 h-14 bg-brand-500/10 rounded-full mb-4"
+            >
+              <svg
+                class="w-7 h-7 text-brand-500"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Lokasi Kami</h3>
+            <p class="text-gray-600">
+              Jl. Merdeka No. 123, Kota, Provinsi 12345
+            </p>
+            <a
+              href="#"
+              class="text-brand-500 hover:text-brand-600 font-medium text-sm mt-2"
+              >Lihat di Maps →</a
+            >
+          </div>
+
+          <!-- Telepon -->
+          <div
+            class="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition duration-300"
+          >
+            <div
+              class="inline-flex items-center justify-center w-14 h-14 bg-brand-500/10 rounded-full mb-4"
+            >
+              <svg
+                class="w-7 h-7 text-brand-500"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773c.26.559.785 1.516 2.322 3.054 1.537 1.537 2.495 2.062 3.054 2.322l.773-1.548a1 1 0 011.06-.54l4.435.74a1 1 0 01.836.986v2.153a1 1 0 01-1 1h-2C7.82 19 4 15.18 4 10.5S7.82 2 12.5 2h2a1 1 0 011 1z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Telepon</h3>
+            <p class="text-gray-600">+62 812-3456-7890</p>
+            <a
+              href="tel:+6281234567890"
+              class="text-brand-500 hover:text-brand-600 font-medium text-sm mt-2"
+              >Hubungi Sekarang →</a
+            >
+          </div>
+
+          <!-- Email -->
+          <div
+            class="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition duration-300"
+          >
+            <div
+              class="inline-flex items-center justify-center w-14 h-14 bg-brand-500/10 rounded-full mb-4"
+            >
+              <svg
+                class="w-7 h-7 text-brand-500"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+                ></path>
+                <path
+                  d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Email</h3>
+            <p class="text-gray-600">info@savoria.com</p>
+            <a
+              href="mailto:info@savoria.com"
+              class="text-brand-500 hover:text-brand-600 font-medium text-sm mt-2"
+              >Kirim Email →</a
+            >
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div class="lg:col-span-2">
+            <div class="bg-white rounded-2xl p-8 shadow-md">
+              <h2 class="text-3xl font-bold text-gray-900 mb-6">Kirim Pesan</h2>
+              <form action="#" method="POST" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Nama Lengkap</label
+                    >
+                    <input
+                      type="text"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      placeholder="Masukkan nama Anda"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Email</label
+                    >
+                    <input
+                      type="email"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      placeholder="email@contoh.com"
+                      required
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-2"
+                    >Nomor Telepon</label
+                  >
+                  <input
+                    type="tel"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                    placeholder="+62 812-3456-7890"
+                    required
+                  />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-2"
+                    >Subjek</label
+                  >
+                  <input
+                    type="text"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                    placeholder="Masukkan subjek pesan"
+                    required
+                  />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-2"
+                    >Pesan</label
+                  >
+                  <textarea
+                    rows="5"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition resize-none"
+                    placeholder="Tuliskan pesan Anda di sini..."
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 rounded-xl transition shadow-lg shadow-orange-500/30"
+                >
+                  Kirim Pesan
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- JAM OPERASIONAL -->
+          <div>
+            <div class="bg-white rounded-2xl p-8 shadow-md">
+              <h2 class="text-2xl font-bold text-gray-900 mb-6">
+                Jam Operasional
+              </h2>
+              <div class="space-y-3 mb-8">
+                <div class="flex justify-between">
+                  <span class="font-medium text-gray-700">Senin</span>
+                  <span class="text-gray-600">10:00 - 22:00</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium text-gray-700">Selasa</span>
+                  <span class="text-gray-600">10:00 - 22:00</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium text-gray-700">Rabu</span>
+                  <span class="text-gray-600">10:00 - 22:00</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium text-gray-700">Kamis</span>
+                  <span class="text-gray-600">10:00 - 22:00</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium text-gray-700">Jumat</span>
+                  <span class="text-gray-600">10:00 - 22:00</span>
+                </div>
+                <div class="flex justify-between border-t border-gray-200 pt-3">
+                  <span class="font-medium text-gray-700">Sabtu</span>
+                  <span class="text-gray-600">08:00 - 23:00</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium text-gray-700">Minggu</span>
+                  <span class="text-gray-600">08:00 - 23:00</span>
+                </div>
+              </div>
+
+              <div class="bg-brand-500/10 rounded-xl p-4 mb-6">
+                <p class="text-sm text-gray-700">
+                  <span class="font-bold">Catatan:</span> Kami tutup pada
+                  hari-hari libur nasional
+                </p>
+              </div>
+
+              <a
+                href="https://wa.me/6281234567890"
+                class="block w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 rounded-xl transition text-center"
+                target="_blank"
+              >
+                💬 Chat di WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAPS SECTION -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">
+          Lokasi Kami di Peta
+        </h2>
+        <div class="rounded-2xl overflow-hidden shadow-xl h-96">
+          <!-- Google Maps Embed (Contoh: Jakarta) -->
+          <!-- UPDATE: Ganti koordinat sesuai lokasi resto Anda -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.269715203697!2d106.8272509!3d-6.1753974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a27d42d8f8f8f%3A0x1234567890abcdef!2sSavoria%20Resto!5e0!3m2!1sid!2sid!4v1234567890"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <div
+          class="mt-8 p-6 bg-brand-500/5 rounded-2xl border border-brand-500/20"
+        >
+          <h3 class="text-lg font-bold text-gray-900 mb-3">
+            📍 Cara Menemukan Kami
+          </h3>
+          <p class="text-gray-600 mb-4">
+            Savoria Resto berlokasi di pusat kota dengan akses mudah dari
+            berbagai arah. Anda bisa menggunakan Google Maps atau aplikasi
+            navigasi lainnya untuk menemukan lokasi kami.
+          </p>
+          <div class="flex gap-4">
+            <a
+              href="https://www.google.com/maps/search/Savoria+Resto/@-6.1753974,106.8272509,15z"
+              target="_blank"
+              class="flex-1 bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 rounded-xl transition text-center"
+            >
+              🗺️ Buka di Google Maps
+            </a>
+            <a
+              href="https://wa.me/6281234567890?text=Halo%20Savoria%2C%20saya%20ingin%20tahu%20lokasi%20resto%20kalian"
+              target="_blank"
+              class="flex-1 bg-green-500 hover:bg-green-600 text-white font-bold py-3 rounded-xl transition text-center"
+            >
+              💬 Tanya di WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8"
+      >
+        <div>
+          <h4 class="text-2xl font-bold text-brand-500 mb-4">Savoria.</h4>
+          <p class="text-gray-400">
+            Menyajikan pengalaman kuliner tak terlupakan sejak 2024. Rasa
+            bintang lima, harga mahasiswa.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Navigasi</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li>
+              <a href="about.html" class="hover:text-brand-500 transition"
+                >Tentang Kami</a
+              >
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-brand-500 transition"
+                >Daftar Menu</a
+              >
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-brand-500 transition"
+                >Hubungi Kami</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Jam Operasional</h4>
+          <p class="text-gray-400">Senin - Jumat: 10:00 - 22:00</p>
+          <p class="text-gray-400">Sabtu - Minggu: 08:00 - 23:00</p>
+        </div>
+      </div>
+      <div
+        class="text-center text-gray-500 text-sm mt-12 pt-8 border-t border-gray-800"
+      >
+        &copy; 2026 Savoria Resto. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>

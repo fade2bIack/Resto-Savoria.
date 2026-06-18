@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeri | Savoria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                500: "#f97316", // Warna Orange khas resto
+                600: "#ea580c",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50 font-sans text-gray-800">
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20">
+          <div class="flex items-center">
+            <span class="text-2xl font-bold text-brand-500">Savoria.</span>
+          </div>
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >About</a
+            >
+            <a
+              href="menu.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Menu</a
+            >
+            <a href="gallery.html" class="text-brand-500 font-semibold"
+              >Gallery</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Contact</a
+            >
+          </div>
+          <div class="hidden md:flex items-center space-x-4">
+            <div class="relative group">
+              <button
+                class="text-gray-600 hover:text-brand-500 font-medium flex items-center space-x-1 transition"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+                <span>Akun</span>
+              </button>
+              <div
+                class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
+              >
+                <a
+                  href="login.html"
+                  class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-t-lg"
+                  >🔐 Masuk</a
+                >
+                <a
+                  href="signup.html"
+                  class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-b-lg border-t border-gray-100"
+                  >✍️ Daftar Akun Baru</a
+                >
+              </div>
+            </div>
+            <a
+              href="book.html"
+              class="bg-brand-500 hover:bg-brand-600 text-white px-5 py-2 rounded-full font-medium transition shadow-lg shadow-orange-500/30"
+              >Reservasi Meja</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HEADER SECTION -->
+    <section
+      class="pt-28 pb-16 bg-gradient-to-br from-brand-500/5 to-brand-500/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-4">
+          Galeri <span class="text-brand-500">Kami</span>
+        </h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Nikmati koleksi foto suasana restoran dan hidangan lezat yang kami
+          sajikan
+        </p>
+      </div>
+    </section>
+
+    <!-- FILTER BUTTONS -->
+    <section class="py-8 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-center flex-wrap gap-3">
+          <button
+            class="bg-brand-500 text-white px-6 py-2 rounded-full font-medium hover:bg-brand-600 transition"
+          >
+            Semua
+          </button>
+          <button
+            class="bg-gray-100 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-200 transition"
+          >
+            Makanan
+          </button>
+          <button
+            class="bg-gray-100 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-200 transition"
+          >
+            Suasana
+          </button>
+          <button
+            class="bg-gray-100 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-200 transition"
+          >
+            Minuman
+          </button>
+          <button
+            class="bg-gray-100 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-200 transition"
+          >
+            Event
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY GRID -->
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Gallery Item 1 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=600&auto=format&fit=crop"
+              alt="Makanan"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Iga Bakar Premium</h3>
+                <p class="text-orange-100 text-sm">Hidangan Spesial</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 2 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=600&auto=format&fit=crop"
+              alt="Suasana"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Ruang Utama</h3>
+                <p class="text-orange-100 text-sm">Suasana Nyaman</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 3 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=600&auto=format&fit=crop"
+              alt="Makanan"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Pasta Truffle</h3>
+                <p class="text-orange-100 text-sm">Menu Favorit</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 4 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=600&auto=format&fit=crop"
+              alt="Minuman"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Minuman Segar</h3>
+                <p class="text-orange-100 text-sm">Tropical Berry</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 5 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600&auto=format&fit=crop"
+              alt="Makanan"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Sushi Spesial</h3>
+                <p class="text-orange-100 text-sm">Autentik Jepang</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 6 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1571407365214-8e5c4b837d38?q=80&w=600&auto=format&fit=crop"
+              alt="Suasana"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Area Dining</h3>
+                <p class="text-orange-100 text-sm">Layanan VIP</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 7 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop"
+              alt="Makanan"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Steak Berkualitas</h3>
+                <p class="text-orange-100 text-sm">Premium Beef</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 8 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1618164436241-4473940571db?q=80&w=600&auto=format&fit=crop"
+              alt="Dessert"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Dessert Cantik</h3>
+                <p class="text-orange-100 text-sm">Kreasi Chef</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gallery Item 9 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-72"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?q=80&w=600&auto=format&fit=crop"
+              alt="Makanan"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition duration-300 flex items-end"
+            >
+              <div class="p-6 text-white w-full">
+                <h3 class="text-xl font-bold">Fusion Cuisine</h3>
+                <p class="text-orange-100 text-sm">Inovasi Rasa</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-extrabold text-gray-900 mb-6">
+          Tertarik Mencoba?
+        </h2>
+        <p class="text-gray-600 text-lg mb-8">
+          Kunjungi Savoria dan rasakan sendiri kelezatan hidangan kami yang
+          menggugah selera.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a
+            href="menu.html"
+            class="bg-brand-500 hover:bg-brand-600 text-white px-8 py-3 rounded-full font-bold transition shadow-lg shadow-orange-500/30"
+            >Lihat Menu</a
+          >
+          <a
+            href="book.html"
+            class="bg-gray-100 hover:bg-gray-200 text-gray-900 px-8 py-3 rounded-full font-bold transition"
+            >Booking Meja</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8"
+      >
+        <div>
+          <h4 class="text-2xl font-bold text-brand-500 mb-4">Savoria.</h4>
+          <p class="text-gray-400">
+            Menyajikan pengalaman kuliner tak terlupakan sejak 2024. Rasa
+            bintang lima, harga mahasiswa.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Navigasi</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li>
+              <a href="about.html" class="hover:text-brand-500 transition"
+                >Tentang Kami</a
+              >
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-brand-500 transition"
+                >Daftar Menu</a
+              >
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-brand-500 transition"
+                >Hubungi Kami</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Jam Operasional</h4>
+          <p class="text-gray-400">Senin - Jumat: 10:00 - 22:00</p>
+          <p class="text-gray-400">Sabtu - Minggu: 08:00 - 23:00</p>
+        </div>
+      </div>
+      <div
+        class="text-center text-gray-500 text-sm mt-12 pt-8 border-t border-gray-800"
+      >
+        &copy; 2026 Savoria Resto. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>

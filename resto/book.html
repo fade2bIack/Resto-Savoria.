@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservasi Meja | Savoria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                500: "#f97316", // Warna Orange khas resto
+                600: "#ea580c",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50 font-sans text-gray-800">
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20">
+          <div class="flex items-center">
+            <span class="text-2xl font-bold text-brand-500">Savoria.</span>
+          </div>
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >About</a
+            >
+            <a
+              href="menu.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Menu</a
+            >
+            <a
+              href="gallery.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Gallery</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-600 hover:text-brand-500 transition"
+              >Contact</a
+            >
+          </div>
+          <div class="hidden md:flex items-center space-x-4">
+            <div class="relative group">
+              <button
+                class="text-gray-600 hover:text-brand-500 font-medium flex items-center space-x-1 transition"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+                <span>Akun</span>
+              </button>
+              <div
+                class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"
+              >
+                <a
+                  href="login.html"
+                  class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-t-lg"
+                  >🔐 Masuk</a
+                >
+                <a
+                  href="signup.html"
+                  class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-b-lg border-t border-gray-100"
+                  >✍️ Daftar Akun Baru</a
+                >
+              </div>
+            </div>
+            <a
+              href="book.html"
+              class="bg-brand-500 hover:bg-brand-600 text-white px-5 py-2 rounded-full font-medium transition shadow-lg shadow-orange-500/30"
+              >Reservasi Meja</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HEADER SECTION -->
+    <section
+      class="pt-28 pb-16 bg-gradient-to-br from-brand-500/5 to-brand-500/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-4">
+          Pesan <span class="text-brand-500">Meja</span>
+        </h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Reservasi meja di Savoria dan nikmati pengalaman kuliner yang tak
+          terlupakan bersama orang-orang terkasih
+        </p>
+      </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <!-- FORM RESERVASI -->
+          <div class="lg:col-span-2">
+            <div class="bg-white rounded-2xl p-8 shadow-md">
+              <h2 class="text-3xl font-bold text-gray-900 mb-8">
+                Formulir Reservasi
+              </h2>
+
+              <form action="#" method="POST" class="space-y-6">
+                <!-- Nama & Email -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Nama Lengkap *</label
+                    >
+                    <input
+                      type="text"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      placeholder="Masukkan nama Anda"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Email *</label
+                    >
+                    <input
+                      type="email"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      placeholder="email@contoh.com"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <!-- Telepon & Jumlah Orang -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Nomor Telepon *</label
+                    >
+                    <input
+                      type="tel"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      placeholder="+62 812-3456-7890"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Jumlah Tamu *</label
+                    >
+                    <select
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      required
+                    >
+                      <option value="">-- Pilih Jumlah Tamu --</option>
+                      <option value="1">1 Orang</option>
+                      <option value="2">2 Orang</option>
+                      <option value="3">3 Orang</option>
+                      <option value="4">4 Orang</option>
+                      <option value="5">5 Orang</option>
+                      <option value="6">6 Orang</option>
+                      <option value="7">7 Orang</option>
+                      <option value="8">8 Orang</option>
+                      <option value="9">9 Orang +</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Tanggal & Waktu -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Tanggal Reservasi *</label
+                    >
+                    <input
+                      type="date"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Waktu Reservasi *</label
+                    >
+                    <select
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                      required
+                    >
+                      <option value="">-- Pilih Waktu --</option>
+                      <option value="10:00">10:00 AM</option>
+                      <option value="10:30">10:30 AM</option>
+                      <option value="11:00">11:00 AM</option>
+                      <option value="11:30">11:30 AM</option>
+                      <option value="12:00">12:00 PM</option>
+                      <option value="12:30">12:30 PM</option>
+                      <option value="13:00">1:00 PM</option>
+                      <option value="13:30">1:30 PM</option>
+                      <option value="17:00">5:00 PM</option>
+                      <option value="17:30">5:30 PM</option>
+                      <option value="18:00">6:00 PM</option>
+                      <option value="18:30">6:30 PM</option>
+                      <option value="19:00">7:00 PM</option>
+                      <option value="19:30">7:30 PM</option>
+                      <option value="20:00">8:00 PM</option>
+                      <option value="20:30">8:30 PM</option>
+                      <option value="21:00">9:00 PM</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Jenis Meja & Permintaan Khusus -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Preferensi Meja</label
+                    >
+                    <select
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                    >
+                      <option value="">-- Pilih Lokasi Meja --</option>
+                      <option value="window">Dekat Jendela</option>
+                      <option value="corner">Pojok/Private</option>
+                      <option value="center">Tengah Ruangan</option>
+                      <option value="outdoor">Area Outdoor</option>
+                      <option value="vip">Ruang VIP</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2"
+                      >Acara Khusus</label
+                    >
+                    <select
+                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition"
+                    >
+                      <option value="">-- Tidak Ada --</option>
+                      <option value="birthday">Ulang Tahun</option>
+                      <option value="anniversary">Anniversary</option>
+                      <option value="engagement">Pertunangan</option>
+                      <option value="business">Pertemuan Bisnis</option>
+                      <option value="gathering">Kumpul Keluarga</option>
+                      <option value="other">Lainnya</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Catatan Khusus -->
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-2"
+                    >Catatan Khusus (Opsional)</label
+                  >
+                  <textarea
+                    rows="4"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition resize-none"
+                    placeholder="Contoh: Alergi, preferensi menu, atau permintaan khusus lainnya..."
+                  ></textarea>
+                </div>
+
+                <!-- Checkbox Persetujuan -->
+                <div class="flex items-start">
+                  <input
+                    type="checkbox"
+                    id="agree"
+                    class="mt-1 rounded border-gray-300 text-brand-500 focus:ring-brand-500"
+                    required
+                  />
+                  <label for="agree" class="ml-3 text-sm text-gray-600">
+                    Saya setuju dengan
+                    <a
+                      href="#"
+                      class="text-brand-500 hover:text-brand-600 font-medium"
+                      >kebijakan privasi</a
+                    >
+                    dan
+                    <a
+                      href="#"
+                      class="text-brand-500 hover:text-brand-600 font-medium"
+                      >syarat & ketentuan</a
+                    >
+                  </label>
+                </div>
+
+                <!-- Submit Button -->
+                <button
+                  type="submit"
+                  class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 rounded-xl transition shadow-lg shadow-orange-500/30"
+                >
+                  Pesan Meja Sekarang
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- INFO & BENEFITS -->
+          <div>
+            <!-- Informasi Umum -->
+            <div class="bg-white rounded-2xl p-8 shadow-md mb-6">
+              <h3 class="text-2xl font-bold text-gray-900 mb-6">
+                Informasi Booking
+              </h3>
+
+              <div class="space-y-4 mb-6">
+                <div class="flex items-start">
+                  <div class="flex-shrink-0">
+                    <div
+                      class="inline-flex items-center justify-center h-8 w-8 rounded-md bg-brand-500/10 text-brand-500"
+                    >
+                      <svg
+                        class="w-5 h-5"
+                        fill="currentColor"
+                        viewBox="0 0 20 20"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                          clip-rule="evenodd"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="ml-4">
+                    <h4 class="text-sm font-medium text-gray-900">
+                      Konfirmasi Instant
+                    </h4>
+                    <p class="mt-1 text-sm text-gray-600">
+                      Dapatkan notifikasi langsung setelah booking
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div class="flex-shrink-0">
+                    <div
+                      class="inline-flex items-center justify-center h-8 w-8 rounded-md bg-brand-500/10 text-brand-500"
+                    >
+                      <svg
+                        class="w-5 h-5"
+                        fill="currentColor"
+                        viewBox="0 0 20 20"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                          clip-rule="evenodd"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="ml-4">
+                    <h4 class="text-sm font-medium text-gray-900">
+                      Bebas Biaya
+                    </h4>
+                    <p class="mt-1 text-sm text-gray-600">
+                      Reservasi gratis tanpa biaya tambahan
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div class="flex-shrink-0">
+                    <div
+                      class="inline-flex items-center justify-center h-8 w-8 rounded-md bg-brand-500/10 text-brand-500"
+                    >
+                      <svg
+                        class="w-5 h-5"
+                        fill="currentColor"
+                        viewBox="0 0 20 20"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                          clip-rule="evenodd"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="ml-4">
+                    <h4 class="text-sm font-medium text-gray-900">Fleksibel</h4>
+                    <p class="mt-1 text-sm text-gray-600">
+                      Ubah atau batalkan booking mudah
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jam Operasional -->
+            <div class="bg-brand-500/10 rounded-2xl p-6 mb-6">
+              <h4 class="text-lg font-bold text-gray-900 mb-4">
+                Jam Operasional
+              </h4>
+              <div class="space-y-2 text-sm">
+                <div class="flex justify-between">
+                  <span class="font-medium text-gray-700">Senin - Jumat</span>
+                  <span class="text-gray-600">10:00 - 22:00</span>
+                </div>
+                <div
+                  class="flex justify-between border-t border-brand-500/20 pt-2"
+                >
+                  <span class="font-medium text-gray-700">Sabtu - Minggu</span>
+                  <span class="text-gray-600">08:00 - 23:00</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hubungi Kami -->
+            <div class="bg-gray-100 rounded-2xl p-6">
+              <h4 class="text-lg font-bold text-gray-900 mb-4">
+                Ada Pertanyaan?
+              </h4>
+              <p class="text-sm text-gray-600 mb-4">
+                Hubungi kami melalui WhatsApp untuk konsultasi reservasi
+              </p>
+              <a
+                href="https://wa.me/6281234567890"
+                target="_blank"
+                class="block w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 rounded-xl transition text-center"
+              >
+                💬 Chat di WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL OFFERS -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">
+          Penawaran Spesial
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Promo 1 -->
+          <div
+            class="bg-gradient-to-br from-brand-500/10 to-brand-500/5 rounded-2xl p-6 border-2 border-brand-500/20"
+          >
+            <div class="flex items-center mb-4">
+              <div class="text-4xl mr-4">🎉</div>
+              <h3 class="text-xl font-bold text-gray-900">Group Booking</h3>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Dapatkan diskon khusus untuk reservasi rombongan 10 orang lebih
+            </p>
+            <a
+              href="contact.html"
+              class="text-brand-500 hover:text-brand-600 font-medium text-sm"
+              >Hubungi Kami →</a
+            >
+          </div>
+
+          <!-- Promo 2 -->
+          <div
+            class="bg-gradient-to-br from-brand-500/10 to-brand-500/5 rounded-2xl p-6 border-2 border-brand-500/20"
+          >
+            <div class="flex items-center mb-4">
+              <div class="text-4xl mr-4">💝</div>
+              <h3 class="text-xl font-bold text-gray-900">Event Spesial</h3>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Paket ulang tahun dan perayaan spesial dengan harga istimewa
+            </p>
+            <a
+              href="contact.html"
+              class="text-brand-500 hover:text-brand-600 font-medium text-sm"
+              >Info Paket →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8"
+      >
+        <div>
+          <h4 class="text-2xl font-bold text-brand-500 mb-4">Savoria.</h4>
+          <p class="text-gray-400">
+            Menyajikan pengalaman kuliner tak terlupakan sejak 2024. Rasa
+            bintang lima, harga mahasiswa.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Navigasi</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li>
+              <a href="about.html" class="hover:text-brand-500 transition"
+                >Tentang Kami</a
+              >
+            </li>
+            <li>
+              <a href="menu.html" class="hover:text-brand-500 transition"
+                >Daftar Menu</a
+              >
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-brand-500 transition"
+                >Hubungi Kami</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold mb-4">Jam Operasional</h4>
+          <p class="text-gray-400">Senin - Jumat: 10:00 - 22:00</p>
+          <p class="text-gray-400">Sabtu - Minggu: 08:00 - 23:00</p>
+        </div>
+      </div>
+      <div
+        class="text-center text-gray-500 text-sm mt-12 pt-8 border-t border-gray-800"
+      >
+        &copy; 2026 Savoria Resto. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
